@@ -1,3 +1,5 @@
+<div lang="fa" dir="rtl">
+
 * [مقدمه‌ای بر قراد‌های هوشمند](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D9%82%D8%AF%D9%85%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-1)
    * [یک قرارداد هوشمند ساده](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%DB%8C%DA%A9-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%B3%D8%A7%D8%AF%D9%87)
    * [مبانی بلاکچین](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D8%A8%D8%A7%D9%86%DB%8C-%D8%A8%D9%84%D8%A7%DA%A9%DA%86%DB%8C%D9%86)
@@ -214,3 +216,5 @@ Team Calls
    * Solidity Logo Guidelines
    * Credits
 * Language Influences
+
+</div>
