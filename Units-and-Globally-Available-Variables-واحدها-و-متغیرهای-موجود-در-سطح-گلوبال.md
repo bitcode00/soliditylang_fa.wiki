@@ -1,8 +1,8 @@
-## Units and Globally Available Variables
+## Units and Globally Available Variables واحدها و متغیرهای موجود در سطح گلوبال
 
 translated by sarem
 
-###  Ether Units
+###  Ether Units واحدهای اتر
 
 <div lang='fa' dir='rtl'>
 یک عدد لیترال می‌تواند یک پسوند wei، gwei یا ether بگیرد تا یک زیرمجموعه از اتر تعیین کند، جایی که اعداد اتر بدون پسوند Wei فرض می‌شوند.
