@@ -2,235 +2,428 @@
 
 # BASICS
 
-## [مقدمه‌ای بر قراد‌های هوشمند](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D9%82%D8%AF%D9%85%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-1)
-  ### [یک قرارداد هوشمند ساده](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%DB%8C%DA%A9-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%B3%D8%A7%D8%AF%D9%87)
-  ### [مبانی بلاکچین](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D8%A8%D8%A7%D9%86%DB%8C-%D8%A8%D9%84%D8%A7%DA%A9%DA%86%DB%8C%D9%86)
-  ### [ماشین مجازی اتریوم](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%AA%D8%B1%DB%8C%D9%88%D9%85)
-## [نصب کامپایلر سالیدیتی](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C)
+### [مقدمه‌ای بر قراد‌های هوشمند](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D9%82%D8%AF%D9%85%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-1)
 
-  ### [نسخه بندی](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%86%D8%B3%D8%AE%D9%87-%D8%A8%D9%86%D8%AF%DB%8C)
-  ### [ریمیکس](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%B1%DB%8C%D9%85%DB%8C%DA%A9%D8%B3)
-  ### [npm / Node.js](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#npm--nodejs)
-  ### [داکر](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%AF%D8%A7%DA%A9%D8%B1)
-  ### [بسته‌های لینوکس](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A8%D8%B3%D8%AA%D9%87%D9%87%D8%A7%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3)
-  ### [بسته‌های مک‌او اس](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A8%D8%B3%D8%AA%D9%87%D9%87%D8%A7%DB%8C-%D9%85%DA%A9%D8%A7%D9%88-%D8%A7%D8%B3)
-  ### [باینری‌های استاتیک](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A8%D8%A7%DB%8C%D9%86%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AA%DB%8C%DA%A9)
-  ### [نسخه از منبع](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%86%D8%B3%D8%AE%D9%87-%D8%A7%D8%B2-%D9%85%D9%86%D8%A8%D8%B9)
-  ### [گزینه‌های CMake](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%DA%AF%D8%B2%DB%8C%D9%86%D9%87%D9%87%D8%A7%DB%8C-cmake)
-  ### [رشته نسخه با جزئیات](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%B1%D8%B4%D8%AA%D9%87-%D9%86%D8%B3%D8%AE%D9%87--%D8%A8%D8%A7-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA)
-  ### [اطلاعات مهم در مورد نسخه بندی](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D9%86%D8%B3%D8%AE%D9%87-%D8%A8%D9%86%D8%AF%DB%8C)
+* #### [یک قرارداد هوشمند ساده](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%DB%8C%DA%A9-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%B3%D8%A7%D8%AF%D9%87)
 
-## [سالیدیتی با مثال](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84)
-  ### [رای گیری](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D8%B1%D8%A7%DB%8C-%DA%AF%DB%8C%D8%B1%DB%8C)
-  ### [مزایده کور](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D9%85%D8%B2%D8%A7%DB%8C%D8%AF%D9%87-%DA%A9%D9%88%D8%B1)
-  ### [خرید امن از راه دور](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A7%D9%85%D9%86-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%AF%D9%88%D8%B1)
-  ### [کانال پرداخت خرد](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AE%D8%B1%D8%AF)
-  ### [قراردادهای ماژولی](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%DA%98%D9%88%D9%84%DB%8C)
+* #### [مبانی بلاکچین](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D8%A8%D8%A7%D9%86%DB%8C-%D8%A8%D9%84%D8%A7%DA%A9%DA%86%DB%8C%D9%86)
+
+* #### [ماشین مجازی اتریوم](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%85%D9%82%D8%AF%D9%85%D9%87%E2%80%8C%D8%A7%DB%8C-%D8%A8%D8%B1-%D9%82%D8%B1%D8%A7%D8%AF%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF#%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A7%D8%AA%D8%B1%DB%8C%D9%88%D9%85)
+
+### [نصب کامپایلر سالیدیتی](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C)
+
+* #### [نسخه بندی](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%86%D8%B3%D8%AE%D9%87-%D8%A8%D9%86%D8%AF%DB%8C)
+
+* #### [ریمیکس](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%B1%DB%8C%D9%85%DB%8C%DA%A9%D8%B3)
+
+* #### [npm / Node.js](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#npm--nodejs)
+
+* #### [داکر](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%AF%D8%A7%DA%A9%D8%B1)
+
+* #### [بسته‌های لینوکس](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A8%D8%B3%D8%AA%D9%87%D9%87%D8%A7%DB%8C-%D9%84%DB%8C%D9%86%D9%88%DA%A9%D8%B3)
+
+* #### [بسته‌های مک‌او اس](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A8%D8%B3%D8%AA%D9%87%D9%87%D8%A7%DB%8C-%D9%85%DA%A9%D8%A7%D9%88-%D8%A7%D8%B3)
+
+* #### [باینری‌های استاتیک](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A8%D8%A7%DB%8C%D9%86%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AA%DB%8C%DA%A9)
+
+* #### [نسخه از منبع](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%86%D8%B3%D8%AE%D9%87-%D8%A7%D8%B2-%D9%85%D9%86%D8%A8%D8%B9)
+
+* #### [گزینه‌های CMake](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%DA%AF%D8%B2%DB%8C%D9%86%D9%87%D9%87%D8%A7%DB%8C-cmake)
+
+* #### [رشته نسخه با جزئیات](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%B1%D8%B4%D8%AA%D9%87-%D9%86%D8%B3%D8%AE%D9%87--%D8%A8%D8%A7-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA)
+
+* #### [اطلاعات مهم در مورد نسخه بندی](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%86%D8%B5%D8%A8-%DA%A9%D8%A7%D9%85%D9%BE%D8%A7%DB%8C%D9%84%D8%B1-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D9%86%D8%B3%D8%AE%D9%87-%D8%A8%D9%86%D8%AF%DB%8C)
+
+### [سالیدیتی با مثال](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84)
+
+* #### [رای گیری](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D8%B1%D8%A7%DB%8C-%DA%AF%DB%8C%D8%B1%DB%8C)
+
+* #### [مزایده کور](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D9%85%D8%B2%D8%A7%DB%8C%D8%AF%D9%87-%DA%A9%D9%88%D8%B1)
+
+* #### [خرید امن از راه دور](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A7%D9%85%D9%86-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%AF%D9%88%D8%B1)
+
+* #### [کانال پرداخت خرد](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%DA%A9%D8%A7%D9%86%D8%A7%D9%84-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AE%D8%B1%D8%AF)
+
+* #### [قراردادهای ماژولی](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D8%A7-%D9%85%D8%AB%D8%A7%D9%84#%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%DA%98%D9%88%D9%84%DB%8C)
 
 ---
 
 # توضیحات زبان
 
-## [چیدمان یک فایل منبع سالیدیتی](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C)
-  ### [مشخص کننده‌ی لایسنس SPDX](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%85%D8%B4%D8%AE%D8%B5-%DA%A9%D9%86%D9%86%D8%AF%D9%87%DB%8C-%D9%84%D8%A7%DB%8C%D8%B3%D9%86%D8%B3--spdx)
-  ### [پراگماها](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%BE%D8%B1%D8%A7%DA%AF%D9%85%D8%A7%D9%87%D8%A7)
-  ### [ایمپورت کردن سایر فایل‌های منبع](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A7%DB%8C%D9%85%D9%BE%D9%88%D8%B1%D8%AA-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B3%D8%A7%DB%8C%D8%B1-%D9%81%D8%A7%DB%8C%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%A8%D8%B9)
-  ### [کامنت‌ها](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%DA%A9%D8%A7%D9%85%D9%86%D8%AA%D9%87%D8%A7)
-## [ساختار قرارداد](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF)
-  ### [متغیرهای حالت](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D8%AD%D8%A7%D9%84%D8%AA)
-  ### [توابع](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%AA%D9%88%D8%A7%D8%A8%D8%B9)
-  ### [توابع اصلاح کننده](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%AA%D9%88%D8%A7%D8%A8%D8%B9-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%DA%A9%D9%86%D9%86%D8%AF%D9%87)
-  ### [رویدادها](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF%D9%87%D8%A7)
-  ### [خطاها](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%AE%D8%B7%D8%A7%D9%87%D8%A7)
-  ### [انواع Struct](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-struct)
-  ### [انواع Enum](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-enum)
-## [انواع](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9)
-  ### [انواع مقدار](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D9%85%D9%82%D8%AF%D8%A7%D8%B1)
-  ### [انواع مرجع](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D9%85%D8%B1%D8%AC%D8%B9)
-  ### [انواع نگاشت‌ها](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9--%D9%86%DA%AF%D8%A7%D8%B4%D8%AA%D9%87%D8%A7)
-  ### [اپراتورهایی شامل LValues](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%D9%87%D8%A7%DB%8C%DB%8C-%D8%B4%D8%A7%D9%85%D9%84--lvalues)
-  ### [تبدیل بین نوع‌های اصلی](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%A8%DB%8C%D9%86-%D9%86%D9%88%D8%B9%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%84%DB%8C)
-  ### [تبدیل بین لیترال‌ها و نوع‌های اصلی](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%A8%DB%8C%D9%86-%D9%84%DB%8C%D8%AA%D8%B1%D8%A7%D9%84%D9%87%D8%A7-%D9%88-%D9%86%D9%88%D8%B9%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%84%DB%8C)
-## [Units and Globally Available Variables واحدها و متغیرهای موجود در سطح گلوبال](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#ether-units)
+### [چیدمان یک فایل منبع سالیدیتی](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C)
 
-  ### [Ether Units](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#ether-units)
-  ### [Time Units](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#time-units)
-  ### [Special Variables and Functions](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#special-variables-and-functions-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7-%D9%88-%D8%AA%D9%88%D8%A7%D8%A8%D8%B9-%D8%AE%D8%A7%D8%B5)
+* #### [مشخص کننده‌ی لایسنس SPDX](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%85%D8%B4%D8%AE%D8%B5-%DA%A9%D9%86%D9%86%D8%AF%D9%87%DB%8C-%D9%84%D8%A7%DB%8C%D8%B3%D9%86%D8%B3--spdx)
 
-## Expressions and Control Structures
-  ### Control Structures
-  ### Function Calls
-  ### Creating Contracts via new
-  ### Order of Evaluation of Expressions
-  ### Assignment
-  ### Scoping and Declarations
-  ### Checked or Unchecked Arithmetic
-  ### Error handling: Assert, Require, Revert and Exceptions
-## Contracts
-  ### Creating Contracts
-  ### Visibility and Getters
-  ### Function Modifiers
-  ### Constant and Immutable State Variables
-  ### Functions
-  ### Events
-  ### Errors and the Revert Statement
-  ### Inheritance
-  ### Abstract Contracts
-  ### Interfaces
-  ### Libraries
-  ### Using For
-## Inline Assembly
-  ### Example
-  ### Access to External Variables, Functions and Libraries
-  ### Things to Avoid
-  ### Conventions in Solidity
-## Cheatsheet
-  ### Order of Precedence of Operators
-  ### Global Variables
-  ### Function Visibility Specifiers
-  ### Modifiers
-  ### Reserved Keywords
-## Language Grammar
+* #### [پراگماها](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D9%BE%D8%B1%D8%A7%DA%AF%D9%85%D8%A7%D9%87%D8%A7)
 
-  ### Compiler
+* #### [ایمپورت کردن سایر فایل‌های منبع](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%D8%A7%DB%8C%D9%85%D9%BE%D9%88%D8%B1%D8%AA-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B3%D8%A7%DB%8C%D8%B1-%D9%81%D8%A7%DB%8C%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%A8%D8%B9)
 
-## Using the Compiler
-  ### Using the Commandline Compiler
-  ### Setting the EVM Version to Target
-  ### Compiler Input and Output JSON Description
-  ### Compiler Tools
-## Analysing the Compiler Output
+* #### [کامنت‌ها](https://github.com/bitcode00/soliditylang_fa/wiki/%DA%86%DB%8C%D8%AF%D9%85%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D9%85%D9%86%D8%A8%D8%B9-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C#%DA%A9%D8%A7%D9%85%D9%86%D8%AA%D9%87%D8%A7)
+
+### [ساختار قرارداد](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF)
+
+* #### [متغیرهای حالت](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D8%AD%D8%A7%D9%84%D8%AA)
+
+* #### [توابع](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%AA%D9%88%D8%A7%D8%A8%D8%B9)
+
+* #### [توابع اصلاح کننده](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%AA%D9%88%D8%A7%D8%A8%D8%B9-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%DA%A9%D9%86%D9%86%D8%AF%D9%87)
+
+* #### [رویدادها](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF%D9%87%D8%A7)
+
+* #### [خطاها](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%AE%D8%B7%D8%A7%D9%87%D8%A7)
+
+* #### [انواع Struct](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-struct)
+
+* #### [انواع Enum](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-enum)
+
+### [انواع](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9)
+
+* #### [انواع مقدار](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D9%85%D9%82%D8%AF%D8%A7%D8%B1)
+
+* #### [انواع مرجع](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D9%85%D8%B1%D8%AC%D8%B9)
+
+* #### [انواع نگاشت‌ها](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%86%D9%88%D8%A7%D8%B9--%D9%86%DA%AF%D8%A7%D8%B4%D8%AA%D9%87%D8%A7)
+
+* #### [اپراتورهایی شامل LValues](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%A7%D9%BE%D8%B1%D8%A7%D8%AA%D9%88%D8%B1%D9%87%D8%A7%DB%8C%DB%8C-%D8%B4%D8%A7%D9%85%D9%84--lvalues)
+
+* #### [تبدیل بین نوع‌های اصلی](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%A8%DB%8C%D9%86-%D9%86%D9%88%D8%B9%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%84%DB%8C)
+
+* #### [تبدیل بین لیترال‌ها و نوع‌های اصلی](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%A7%D9%86%D9%88%D8%A7%D8%B9#%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%A8%DB%8C%D9%86-%D9%84%DB%8C%D8%AA%D8%B1%D8%A7%D9%84%D9%87%D8%A7-%D9%88-%D9%86%D9%88%D8%B9%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%84%DB%8C)
+
+### [Units and Globally Available Variables واحدها و متغیرهای موجود در سطح گلوبال](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#ether-units)
+
+* #### [Ether Units](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#ether-units)
+
+* #### [Time Units](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#time-units)
+
+* #### [Special Variables and Functions](https://github.com/bitcode00/soliditylang_fa/wiki/Units-and-Globally-Available-Variables-%D9%88%D8%A7%D8%AD%D8%AF%D9%87%D8%A7-%D9%88-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%B7%D8%AD-%DA%AF%D9%84%D9%88%D8%A8%D8%A7%D9%84#special-variables-and-functions-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7-%D9%88-%D8%AA%D9%88%D8%A7%D8%A8%D8%B9-%D8%AE%D8%A7%D8%B5)
+
+### [ Expressions and Control Structures ]()
+
+* #### [ Control Structures ]()
+
+* #### [ Function Calls ]()
+
+* #### [ Creating Contracts via new ]()
+
+* #### [ Order of Evaluation of Expressions ]()
+
+* #### [ Assignment ]()
+
+* #### [ Scoping and Declarations ]()
+
+* #### [ Checked or Unchecked Arithmetic ]()
+
+* #### [ Error handling: Assert, Require, Revert and Exceptions ]()
+
+### [ Contracts ]()
+
+* #### [ Creating Contracts ]()
+
+* #### [ Visibility and Getters ]()
+
+* #### [ Function Modifiers ]()
+
+* #### [ Constant and Immutable State Variables ]()
+
+* #### [ Functions ]()
+
+* #### [ Events ]()
+
+* #### [ Errors and the Revert Statement ]()
+
+* #### [ Inheritance ]()
+
+* #### [ Abstract Contracts ]()
+
+* #### [ Interfaces ]()
+
+* #### [ Libraries ]()
+
+* #### [ Using For ]()
+
+### [ Inline Assembly ]()
+
+* #### [ Example ]()
+
+* #### [ Access to External Variables, Functions and Libraries ]()
+
+* #### [ Things to Avoid ]()
+
+* #### [ Conventions in Solidity ]()
+
+### [ Cheatsheet ]()
+
+* #### [ Order of Precedence of Operators ]()
+
+* #### [ Global Variables ]()
+
+* #### [ Function Visibility Specifiers ]()
+
+* #### [ Modifiers ]()
+
+* #### [ Reserved Keywords ]()
+
+### [ Language Grammar ]()
+
+* #### [ Compiler ]()
+
+### [ Using the Compiler ]()
+
+* #### [ Using the Commandline Compiler ]()
+
+* #### [ Setting the EVM Version to Target ]()
+
+* #### [ Compiler Input and Output JSON Description ]()
+
+* #### [ Compiler Tools ]()
+
+### [ Analysing the Compiler Output ]()
 
 ---
 
 # Internals
 
-## Layout of State Variables in Storage
-  ### Mappings and Dynamic Arrays
-  ### JSON Output
-## Layout in Memory
-  ### Differences to Layout in Storage
-## Layout of Call Data
-## Cleaning Up Variables
-## Source Mappings
-## The Optimizer
-  ### Benefits of Optimizing Solidity Code
-  ### Differences between Optimized and Non-Optimized Code
-  ### Optimizer Parameter Runs
-  ### Opcode-Based Optimizer Module
-  ### Yul-Based Optimizer Module
-## Contract Metadata
-  ### Encoding of the Metadata Hash in the Bytecode
-  ### Usage for Automatic Interface Generation and NatSpec
-  ### Usage for Source Code Verification
-## Contract ABI Specification
-  ### Basic Design
-  ### Function Selector
-  ### Argument Encoding
-  ### Types
-  ### Design Criteria for the Encoding
-  ### Formal Specification of the Encoding
-  ### Function Selector and Argument Encoding
-  ### Examples
-  ### Use of Dynamic Types
-  ### Events
-  ### Errors
-  ### JSON
-  ### Strict Encoding Mode
-  ### Non-standard Packed Mode
-  ### Encoding of Indexed Event Parameters
+### [ Layout of State Variables in Storage ]()
+
+* #### [ Mappings and Dynamic Arrays ]()
+
+* #### [ JSON Output ]()
+
+### [ Layout in Memory ]()
+
+* #### [ Differences to Layout in Storage ]()
+
+### [ Layout of Call Data ]()
+
+### [ Cleaning Up Variables ]()
+
+### [ Source Mappings ]()
+
+### [ The Optimizer ]()
+
+* #### [ Benefits of Optimizing Solidity Code ]()
+
+* #### [ Differences between Optimized and Non-Optimized Code ]()
+
+* #### [ Optimizer Parameter Runs ]()
+
+* #### [ Opcode-Based Optimizer Module ]()
+
+* #### [ Yul-Based Optimizer Module ]()
+
+### [ Contract Metadata ]()
+
+* #### [ Encoding of the Metadata Hash in the Bytecode ]()
+
+* #### [ Usage for Automatic Interface Generation and NatSpec ]()
+
+* #### [ Usage for Source Code Verification ]()
+
+### [ Contract ABI Specification ]()
+
+* #### [ Basic Design ]()
+
+* #### [ Function Selector ]()
+
+* #### [ Argument Encoding ]()
+
+* #### [ Types ]()
+
+* #### [ Design Criteria for the Encoding ]()
+
+* #### [ Formal Specification of the Encoding ]()
+
+* #### [ Function Selector and Argument Encoding ]()
+
+* #### [ Examples ]()
+
+* #### [ Use of Dynamic Types ]()
+
+* #### [ Events ]()
+
+* #### [ Errors ]()
+
+* #### [ JSON ]()
+
+* #### [ Strict Encoding Mode ]()
+
+* #### [ Non-standard Packed Mode ]()
+
+* #### [ Encoding of Indexed Event Parameters ]()
 
 ---
 
 # Additional Material
 
-## Solidity v0.5.0 Breaking Changes
-  ### Semantic Only Changes
-  ### Semantic and Syntactic Changes
-  ### Explicitness Requirements
-  ### Deprecated Elements
-  ### Interoperability With Older Contracts
-  ### Example
-## Solidity v0.6.0 Breaking Changes
-  ### Changes the Compiler Might not Warn About
-  ### Explicitness Requirements
-  ### Semantic and Syntactic Changes
-  ### New Features
-  ### Interface Changes
-  ### How to update your code
-## Solidity v0.7.0 Breaking Changes
-  ### Silent Changes of the Semantics
-  ### Changes to the Syntax
-  ### Removal of Unused or Unsafe Features
-  ### Interface Changes
-  ### How to update your code
-## Solidity v0.8.0 Breaking Changes
-  ### Silent Changes of the Semantics
-  ### New Restrictions
-  ### Interface Changes
-  ### How to update your code
-## NatSpec Format
-  ### Documentation Example
-  ### Tags
-  ### Documentation Output
-## Security Considerations
-  ### Pitfalls
-  ### Recommendations
-## SMTChecker and Formal Verification
-  ### Tutorial
-  ### SMTChecker Options and Tuning
-  ### Abstraction and False Positives
-  ### Real World Assumptions
-## Resources
-  ### General Resources
-  ### Integrated (Ethereum) Development Environments
-  ### Editor Integrations
-  ### Solidity Tools
-  ### Third-Party Solidity Parsers and Grammars
-## Import Path Resolution
-  ### Virtual Filesystem
-  ### Imports
-  ### Base Path
-  ### Import Remapping
-  ### Using URLs in imports
-## Yul
-  ### Motivation and High-level Description
-  ### Simple Example
-  ### Stand-Alone Usage
-  ### Informal Description of Yul
-  ### Specification of Yul
-  ### Specification of Yul Object
-  ### Yul Optimizer
-  ### Complete ERC20 Example
-## Style Guide
-  ### Introduction
-  ### Code Layout
-  ### Order of Layout
-  ### Naming Conventions
-  ### NatSpec
-## Common Patterns
-  ### Withdrawal from Contracts
-  ### Restricting Access
-  ### State Machine
-## List of Known Bugs
-## Contributing
+### [ Solidity v0.5.0 Breaking Changes ]()
+
+* #### [ Semantic Only Changes ]()
+
+* #### [ Semantic and Syntactic Changes ]()
+
+* #### [ Explicitness Requirements ]()
+
+* #### [ Deprecated Elements ]()
+
+* #### [ Interoperability With Older Contracts ]()
+
+* #### [ Example ]()
+
+### [ Solidity v0.6.0 Breaking Changes ]()
+
+* #### [ Changes the Compiler Might not Warn About ]()
+
+* #### [ Explicitness Requirements ]()
+
+* #### [ Semantic and Syntactic Changes ]()
+
+* #### [ New Features ]()
+
+* #### [ Interface Changes ]()
+
+* #### [ How to update your code ]()
+
+### [ Solidity v0.7.0 Breaking Changes ]()
+
+* #### [ Silent Changes of the Semantics ]()
+
+* #### [ Changes to the Syntax ]()
+
+* #### [ Removal of Unused or Unsafe Features ]()
+
+* #### [ Interface Changes ]()
+
+* #### [ How to update your code ]()
+
+### [ Solidity v0.8.0 Breaking Changes ]()
+
+* #### [ Silent Changes of the Semantics ]()
+
+* #### [ New Restrictions ]()
+
+* #### [ Interface Changes ]()
+
+* #### [ How to update your code ]()
+
+### [ NatSpec Format ]()
+
+* #### [ Documentation Example ]()
+
+* #### [ Tags ]()
+
+* #### [ Documentation Output ]()
+
+### [ Security Considerations ]()
+
+* #### [ Pitfalls ]()
+
+* #### [ Recommendations ]()
+
+### [ SMTChecker and Formal Verification ]()
+
+* #### [ Tutorial ]()
+
+* #### [ SMTChecker Options and Tuning ]()
+
+* #### [ Abstraction and False Positives ]()
+
+* #### [ Real World Assumptions ]()
+
+### [ Resources ]()
+
+* #### [ General Resources ]()
+
+* #### [ Integrated (Ethereum) Development Environments ]()
+
+* #### [ Editor Integrations ]()
+
+* #### [ Solidity Tools ]()
+
+* #### [ Third-Party Solidity Parsers and Grammars ]()
+
+### [ Import Path Resolution ]()
+
+* #### [ Virtual Filesystem ]()
+
+* #### [ Imports ]()
+
+* #### [ Base Path ]()
+
+* #### [ Import Remapping ]()
+
+* #### [ Using URLs in imports ]()
+
+### [ Yul ]()
+
+* #### [ Motivation and High-level Description ]()
+
+* #### [ Simple Example ]()
+
+* #### [ Stand-Alone Usage ]()
+
+* #### [ Informal Description of Yul ]()
+
+* #### [ Specification of Yul ]()
+
+* #### [ Specification of Yul Object ]()
+
+* #### [ Yul Optimizer ]()
+
+* #### [ Complete ERC20 Example ]()
+
+### Style Guide ]()
+
+* #### [ Introduction ]()
+
+* #### [ Code Layout ]()
+
+* #### [ Order of Layout ]()
+
+* #### [ Naming Conventions ]()
+
+* #### [ NatSpec ]()
+
+### Common Patterns ]()
+
+* #### [ Withdrawal from Contracts ]()
+
+* #### [ Restricting Access ]()
+
+* #### [ State Machine ]()
+
+### [ List of Known Bugs ]()
+
+### [ Contributing ]()
 
 # Team Calls
 
-### How to Report Issues
-### Workflow for Pull Requests
-### Running the Compiler Tests
-### Running the Fuzzer via AFL
-### Whiskers
-### Documentation Style Guide
-### Solidity Language Design
-### Solidity Brand Guide
-### The Solidity Brand
-### Solidity Brand Name
-### Solidity Logo License
-### Solidity Logo Guidelines
-### Credits
+* #### [ How to Report Issues ]()
 
-## Language Influences
+* #### [ Workflow for Pull Requests ]()
+
+* #### [ Running the Compiler Tests ]()
+
+* #### [ Running the Fuzzer via AFL ]()
+
+* #### [ Whiskers ]()
+
+* #### [ Documentation Style Guide ]()
+
+* #### [ Solidity Language Design ]()
+
+* #### [ Solidity Brand Guide ]()
+
+* #### [ The Solidity Brand ]()
+
+* #### [ Solidity Brand Name ]()
+
+* #### [ Solidity Logo License ]()
+
+* #### [ Solidity Logo Guidelines ]()
+
+* #### [ Credits ]()
+
+### Language Influences ]()
 
 </div>
