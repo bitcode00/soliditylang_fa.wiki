@@ -227,45 +227,51 @@
 
 ### [ Layout of Call Data ]()
 
-### [ Cleaning Up Variables ]()
+### [ پاک سازی متغیرها ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7)
 
 ### [ Source Mappings ]()
 
-### [ The Optimizer ]()
+### [ بهینه ساز ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%A8%D9%87%DB%8C%D9%86%D9%87-%D8%B3%D8%A7%D8%B2)
 
-* #### [ Benefits of Optimizing Solidity Code ]()
+* #### [ مزایای بهینه سازی کد سالدیتی ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%85%D8%B2%D8%A7%DB%8C%D8%A7%DB%8C-%D8%A8%D9%87%DB%8C%D9%86%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%DA%A9%D8%AF-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C)
 
-* #### [ Differences between Optimized and Non-Optimized Code ]()
+* #### [ تفاوت بین کد بهینه و غیر بهینه ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%A8%DB%8C%D9%86-%DA%A9%D8%AF-%D8%A8%D9%87%DB%8C%D9%86%D9%87-%D9%88-%D8%BA%DB%8C%D8%B1-%D8%A8%D9%87%DB%8C%D9%86%D9%87)
 
-* #### [ Optimizer Parameter Runs ]()
+* #### [ اجراهای پارامتر Optimizer ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%A7%D8%AC%D8%B1%D8%A7%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B1%D8%A7%D9%85%D8%AA%D8%B1-optimizer)
 
-* #### [ Opcode-Based Optimizer Module ]()
+* #### [ ماژول بهینه ساز مبتنی بر آپکد ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%85%D8%A7%DA%98%D9%88%D9%84-%D8%A8%D9%87%DB%8C%D9%86%D9%87-%D8%B3%D8%A7%D8%B2-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D8%A2%D9%BE%DA%A9%D8%AF-opcode-based-optimizer-module)
 
 * #### [ Yul-Based Optimizer Module ]()
 
-### [ Contract Metadata ]()
+* #### [ درون خطی ساده ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%AF%D8%B1%D9%88%D9%86-%D8%AE%D8%B7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-simple-inlining)
 
-* #### [ Encoding of the Metadata Hash in the Bytecode ]()
+### [ قرارداد فراداده
+ ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%81%D8%B1%D8%A7%D8%AF%D8%A7%D8%AF%D9%87)
 
-* #### [ Usage for Automatic Interface Generation and NatSpec ]()
+* #### [ رمزگذاری کردن فراداده‌ هش در بایت‌کد ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D9%81%D8%B1%D8%A7%D8%AF%D8%A7%D8%AF%D9%87-%D9%87%D8%B4-%D8%AF%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AA%DA%A9%D8%AF)
 
-* #### [ Usage for Source Code Verification ]()
+* #### [ کاربرد تولید رابط خودکار (Automatic Interface) و NatSpec ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%B1%D8%A7%D8%A8%D8%B7-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-automatic-interface-%D9%88-natspec)
 
-### [ Contract ABI Specification ]()
+* #### [ کاربرد تأیید کد منبع ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF-%D8%AA%D8%A3%DB%8C%DB%8C%D8%AF-%DA%A9%D8%AF-%D9%85%D9%86%D8%A8%D8%B9)
 
-* #### [ Basic Design ]()
+### [ کاربرد تأیید کد منبع ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF-%D8%AA%D8%A3%DB%8C%DB%8C%D8%AF-%DA%A9%D8%AF-%D9%85%D9%86%D8%A8%D8%B9)
 
-* #### [ Function Selector ]()
+* #### [ طراحی اساسی ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%A7%D8%B3%D8%A7%D8%B3%DB%8C)
 
-* #### [ Argument Encoding ]()
+* #### [ انتخابگر تابع ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%AA%D8%A7%D8%A8%D8%B9)
 
-* #### [ Types ]()
+* #### [ رمزگذاری آرگمان‌‌ها
+ ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B1%DA%AF%D9%85%D8%A7%D9%86%D9%87%D8%A7)
 
-* #### [ Design Criteria for the Encoding ]()
+* #### [ تایپ‌‌ها ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%AA%D8%A7%DB%8C%D9%BE%D9%87%D8%A7)
 
-* #### [ Formal Specification of the Encoding ]()
+* #### [ نگاشت سالیدیتی به تایپ‌های ABI ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%86%DA%AF%D8%A7%D8%B4%D8%AA-%D8%B3%D8%A7%D9%84%DB%8C%D8%AF%DB%8C%D8%AA%DB%8C-%D8%A8%D9%87-%D8%AA%D8%A7%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-abi)
 
-* #### [ Function Selector and Argument Encoding ]()
+* #### [ معیارهای طراحی برای رمزگذاری ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%85%D8%B9%DB%8C%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C)
+
+* #### [ مشخصات رسمی‌ رمزگذاری ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%85%D8%B4%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B1%D8%B3%D9%85%DB%8C-%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C)
+
+* #### [ تابع انتخابگر و رمزگذاری آرگومان ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%DA%AF%D8%B1-%D9%88-%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B1%DA%AF%D9%88%D9%85%D8%A7%D9%86)
 
 * #### [ Examples ]()
 
