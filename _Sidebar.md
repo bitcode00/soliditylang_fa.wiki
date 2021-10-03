@@ -245,8 +245,7 @@
 
 * #### [ درون خطی ساده ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%AF%D8%B1%D9%88%D9%86-%D8%AE%D8%B7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87-simple-inlining)
 
-### [ قرارداد فراداده
- ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%81%D8%B1%D8%A7%D8%AF%D8%A7%D8%AF%D9%87)
+### [ قرارداد فراداده ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D9%81%D8%B1%D8%A7%D8%AF%D8%A7%D8%AF%D9%87)
 
 * #### [ رمزگذاری کردن فراداده‌ هش در بایت‌کد ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86-%D9%81%D8%B1%D8%A7%D8%AF%D8%A7%D8%AF%D9%87-%D9%87%D8%B4-%D8%AF%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AA%DA%A9%D8%AF)
 
@@ -260,8 +259,7 @@
 
 * #### [ انتخابگر تابع ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%AA%D8%A7%D8%A8%D8%B9)
 
-* #### [ رمزگذاری آرگمان‌‌ها
- ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B1%DA%AF%D9%85%D8%A7%D9%86%D9%87%D8%A7)
+* #### [ رمزگذاری آرگمان‌‌ها ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%B1%D9%85%D8%B2%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B1%DA%AF%D9%85%D8%A7%D9%86%D9%87%D8%A7)
 
 * #### [ تایپ‌‌ها ](https://github.com/bitcode00/soliditylang_fa/wiki/%D9%BE%D8%A7%DA%A9-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%AA%D8%BA%DB%8C%D8%B1%D9%87%D8%A7#%D8%AA%D8%A7%DB%8C%D9%BE%D9%87%D8%A7)
 
