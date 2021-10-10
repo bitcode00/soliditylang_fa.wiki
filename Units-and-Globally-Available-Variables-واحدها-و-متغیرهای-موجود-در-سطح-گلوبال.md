@@ -107,7 +107,8 @@ if (block.timestamp >= start + daysAfter * 1 days) {
 #### ABI Encoding and Decoding Functions 
 <div lang='fa' dir='rtl'>
 
-*	`abi.decode(bytes memory encodedData, (...)) returns (...)`  ABI: داده‌های داده شده را رمزگشایی می‌کند، در حالی که تایپ‌ها آن به عنوان آرگومان دوم در پرانتز آورده شده است. مثال: 
+*	`abi.decode(bytes memory encodedData, (...)) returns (...)`  ABI: داده‌های داده شده را رمزگشایی می‌کند، در حالی که تایپ‌ها آن به عنوان آرگومان دوم در پرانتز آورده شده است. مثال:
+ 
 `(uint a, uint[2] memory b, bytes memory c) = abi.decode(data, (uint, uint[2], bytes))`
 *	`abi.encode(...) returns (bytes memory)`: آرگومان‌های داده شده را رمزگذاری می‌کند.
 *	`abi.encodePacked(...) returns (bytes memory)` : رمزگذاری بسته بندی شده(packed encoding) از آرگومان‌های داده شده را انجام می‌دهد. توجه داشته باشید که رمزگذاری بسته بندی شده می‌تواند مبهم باشد!
