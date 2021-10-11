@@ -5,5 +5,3 @@ Persian translation by @bitcode00 team
 @saracodic
 
 @firildax
-
-@saremeskandary
