@@ -301,7 +301,7 @@
 
 * #### [ عناصر منسوخ شده Deprecated Elements ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.5.0----Solidity-v0.5.0-Breaking-Changes#%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D9%85%D9%86%D8%B3%D9%88%D8%AE-%D8%B4%D8%AF%D9%87--deprecated-elements)
 
-              * ##### [ رابط خط فرمان و JSON (Command Line and JSON Interfaces ) ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.5.0----Solidity-v0.5.0-Breaking-Changes#%D8%B1%D8%A7%D8%A8%D8%B7-%D8%AE%D8%B7-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D9%88-json-command-line-and-json-interfaces-)
+  * ##### [ رابط خط فرمان و JSON (Command Line and JSON Interfaces ) ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.5.0----Solidity-v0.5.0-Breaking-Changes#%D8%B1%D8%A7%D8%A8%D8%B7-%D8%AE%D8%B7-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D9%88-json-command-line-and-json-interfaces-)
 
   * ##### [ سازنده Constructors ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.5.0----Solidity-v0.5.0-Breaking-Changes#%D8%B3%D8%A7%D8%B2%D9%86%D8%AF%D9%87-constructors)
 
