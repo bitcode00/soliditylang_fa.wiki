@@ -325,7 +325,7 @@
 
 * #### [ الزامات صریح Explicitness Requirements ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.6.0----Solidity-v0.6.0-Breaking-Changes#%D8%A7%D9%84%D8%B2%D8%A7%D9%85%D8%A7%D8%AA-%D8%B5%D8%B1%DB%8C%D8%ADexplicitness-requirements)
 
-* #### [ تغییرات معنایی و نحوی Semantic and Syntactic Changes ][(](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.6.0----Solidity-v0.6.0-Breaking-Changes#%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C-%D9%88-%D9%86%D8%AD%D9%88%DB%8Csemantic-and-syntactic-changes))
+* #### [ تغییرات معنایی و نحوی Semantic and Syntactic Changes ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.6.0----Solidity-v0.6.0-Breaking-Changes#%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D8%B9%D9%86%D8%A7%DB%8C%DB%8C-%D9%88-%D9%86%D8%AD%D9%88%DB%8Csemantic-and-syntactic-changes)
 
 * #### [ خصوصیات جدید ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.6.0----Solidity-v0.6.0-Breaking-Changes#%D8%AE%D8%B5%D9%88%D8%B5%DB%8C%D8%A7%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF)
 
@@ -353,7 +353,7 @@
 
   * ##### [ توابع و رویدادها ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.7.0----Solidity-v0.7.0-Breaking-Changes#%D8%AA%D9%88%D8%A7%D8%A8%D8%B9-%D9%88-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF%D9%87%D8%A7)
 
-  * ##### [ اصطلاحات ]((https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.7.0----Solidity-v0.7.0-Breaking-Changes#%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AD%D8%A7%D8%AA))
+  * ##### [ اصطلاحات ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.7.0----Solidity-v0.7.0-Breaking-Changes#%D8%A7%D8%B5%D8%B7%D9%84%D8%A7%D8%AD%D8%A7%D8%AA)
 
   * ##### [ اعلامیه ها ](https://github.com/bitcode00/soliditylang_fa/wiki/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%B3%D8%A7%D9%84%D8%AF%DB%8C%D8%AA%DB%8C-v0.7.0----Solidity-v0.7.0-Breaking-Changes#%D8%A7%D8%B9%D9%84%D8%A7%D9%85%DB%8C%D9%87-%D9%87%D8%A7)
 
